@@ -1474,8 +1474,8 @@
   },
   {
     "guid": "9e272c5c-eeca-11f1-80ca-97b34b16d526",
-    "title": "Christopher Mohead Builds His Own Stage",
-    "pub_date": "Thu, 03 Dec 2026 05:00:00 -0000",
+    "title": "Chris Mohead Builds His Own Stage",
+    "pub_date": "Thu, 03 Dec 2026 17:41:00 -0000",
     "season": null,
     "episode_number": null,
     "spotify_url": null,
@@ -1575,6 +1575,17 @@
     "guid": "fe830de8-7b46-11f1-bd08-0f86bcdafebc",
     "title": "Rewiring the Muse with Greg Hemmings",
     "pub_date": "Thu, 09 Jul 2026 03:33:00 -0000",
+    "season": null,
+    "episode_number": null,
+    "spotify_url": null,
+    "guests": [],
+    "themes": [],
+    "needs_review": true
+  },
+  {
+    "guid": "13e508c0-f41a-11f1-a33d-c7e4ae052f9d",
+    "title": "The Data Behind Doing Good with Josh Liljenquist",
+    "pub_date": "Thu, 10 Dec 2026 05:00:00 -0000",
     "season": null,
     "episode_number": null,
     "spotify_url": null,
